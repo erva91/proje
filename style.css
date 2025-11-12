@@ -1,0 +1,142 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.8s ease;
+  background-color: #f2fff0; /* Beyazımsı yeşil */
+  overflow-x: hidden;
+}
+
+/* Duygu renkleri */
+body.negative { background-color: #ffe6e6; } /* Beyazımsı kırmızı */
+body.positive { background-color: #e6f3ff; } /* Beyazımsı mavi */
+body.neutral { background-color: #fff9e6; }  /* Beyazımsı sarı */
+
+/* Üst bar */
+.top-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 20px;
+  z-index: 100;
+}
+
+/* Menü ikonu (hamburger) */
+.menu-icon {
+  font-size: 26px;
+  cursor: pointer;
+  color: #004a99;
+  transition: transform 0.2s ease;
+}
+.menu-icon:hover { transform: scale(1.2); }
+
+/* Kenar menü */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -320px;
+  width: 280px;
+  height: 100%;
+  background-color: #ffffff;
+  box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+  transition: right 0.4s ease;
+  padding: 60px 25px;
+  z-index: 200;
+}
+.side-menu.open { right: 0; }
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #004a99;
+}
+
+/* Menü öğeleri */
+.menu-item {
+  color: #004a99;
+  cursor: pointer;
+  margin: 25px 0;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+.menu-item:hover { color: #007bff; }
+
+/* Ana içerik */
+.container {
+  background: #ffffffb3;
+  border-radius: 30px;
+  padding: 40px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 80%;
+  max-width: 600px;
+}
+
+.container h2 {
+  color: #004a99;
+  margin-bottom: 20px;
+}
+
+/* Oval metin alanı */
+#text-area {
+  width: 100%;
+  height: 80px;
+  border-radius: 40px;
+  border: 2px solid #69a8ff;
+  padding: 20px;
+  font-size: 16px;
+  outline: none;
+  resize: none;
+  background-color: #ffffff;
+  transition: box-shadow 0.3s ease;
+}
+#text-area:focus { box-shadow: 0 0 10px #69a8ff; }
+
+/* Buton */
+#analyze-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #4d94ff, #66b3ff);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#analyze-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(77, 148, 255, 0.5);
+}
+
+/* Sonuç kartı */
+.card {
+  margin-top: 25px;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+}
+#sentiment {
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #004a99;
+}
+#suggestions {
+  color: #333;
+  margin-top: 10px;
+  white-space: pre-line;
+  font-size: 0.95em;
+}

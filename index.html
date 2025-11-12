@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duygu Analiz Aracı 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Üst Menü -->
+  <div class="top-bar">
+    <div class="menu-icon" id="menuBtn">&#9776;</div>
+  </div>
+
+  <!-- Kenar Menü -->
+  <div class="side-menu" id="sideMenu">
+    <button class="close-btn" id="closeMenu">&times;</button>
+    <h3 class="menu-item" data-page="anasayfa">✏️ Cümle Yaz</h3>
+    <h3 class="menu-item" data-page="proje">📘 Proje Hakkında</h3>
+    <h3 class="menu-item" data-page="yaygin">🌱 Yaygınlaştırma Nedir</h3>
+    <h3 class="menu-item" data-page="ulas">📞 Bize Ulaşın</h3>
+  </div>
+
+  <!-- Ana içerik -->
+  <div class="container fade-in" id="mainContent">
+    <h2>Duygu Analiz Aracı</h2>
+    <textarea id="text-area" placeholder="Bir cümle yazınız..."></textarea>
+    <button id="analyze-btn">Analiz Et</button>
+    <div class="card">
+      <p id="sentiment"></p>
+      <p id="suggestions"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
